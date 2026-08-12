@@ -58,7 +58,3 @@ Soy estudiante de TSU en Desarrollo e Innovación de Software radicada en Mérid
 
 <br/>
 
-<div align="center">
-  <!-- Tarjeta de estadísticas de GitHub en tonos oscuros con lila -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Venus-Semino&show_icons=true&hide_border=true&bg_color=141414&title_color=C8A2C8&text_color=9f9f9f&icon_color=C8A2C8" alt="Estadísticas de GitHub" />
-</div>
