@@ -26,17 +26,23 @@
 Estudiante de TSU en Desarrollo e Innovación de Software apasionada por el desarrollo Frontend y las tecnologías Cloud. 
 📍 Mérida, Yucatán, México.
 
-### Sobre mí
-*  Actualmente enfocada en tecnologías en la nube y en mi preparación para la certificación **AWS Certified Cloud Practitioner**.
-*  Me gusta diseñar desde interfaces atractivas hasta arquitecturas de microservicios.
-*  Orgullosa miembro estudiantil de IEEE (promoviendo iniciativas como WIE).
-*  Entusiasta del customing y optimización de entornos en Arch Linux, como de igual forma utilizar Windows
+### ✧ Sobre mi esencia y trabajo
 
-### Proyectos Destacados
-* 🍿 **VeryLike:** Plataforma web construida con una arquitectura de microservicios en .NET 10, integrada con la API de TMDB.
-* 🎮 **API Tienda de Videojuegos:** Backend robusto desarrollado con Java y Spring Boot para la gestión de inventario y compras, implementando seguridad con JWT.
-* 👾 **PokéDex REST API:** Una API ligera con filtrado de consultas y manejo de errores personalizados construida con Python y FastAPI.
+Soy estudiante de TSU en Desarrollo e Innovación de Software radicada en Mérida, Yucatán. Mi enfoque combina la funcionalidad robusta con una estética cuidada, prestando especial atención a los detalles arquitectónicos y visuales.
 
+*  **Enfoque actual:** Tecnologías Cloud (en preparación para AWS Certified Cloud Practitioner) y desarrollo Frontend.
+*  **Comunidad:** Miembro estudiantil de IEEE, impulsando la participación en iniciativas como WIE.
+*  **Personalización:** Disfruto optimizando y diseñando mis propios entornos de trabajo minimalistas (Arch Linux, Hyprland).
+
+### ✧ Proyectos Destacados
+
+| Proyecto | Descripción | Stack Tecnológico |
+| :--- | :--- | :--- |
+| **VeryLike** | Plataforma web integrada con la API de TMDB. | `.NET 10` `Microservicios` |
+| **API Tienda** | Backend para gestión de inventario y compras con seguridad JWT. | `Java` `Spring Boot` |
+| **PokéDex API** | API ligera con filtrado de consultas y manejo de errores personalizados. | `Python` `FastAPI` |
+
+<br/>
 ### Tecnologías y Herramientas
 * **Lenguajes:** C#, Java, Python, JavaScript, HTML
 * **Frameworks & Tech:** .NET, Spring Boot, FastAPI, AWS
