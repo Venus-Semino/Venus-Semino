@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/Venus-Semino/Venus-Semino/blob/main/descarga%20(1).gif" width="700" alt="Banner de Venus" />
+<img src="https://github.com/Venus-Semino/Venus-Semino/blob/main/ciudad.jpg" width="700" alt="Banner de Venus" />
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=24&pause=1000&color=C8A2C8&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Venus+Getseman%C3%AD+%E2%9C%A8;Desarrolladora+Frontend+%26+Cloud;Fusi%C3%B3n+de+Arte%2C+L%C3%B3gica+y+Minimalismo" alt="Typing SVG" />
 </div>
 
