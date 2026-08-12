@@ -1,16 +1,20 @@
-## Hi there 👋
+# ¡Hola! Soy Venus Getsemaní 
 
-<!--
-**Venus-Semino/Venus-Semino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de TSU en Desarrollo e Innovación de Software apasionada por el desarrollo Frontend y las tecnologías Cloud. 
+📍 Mérida, Yucatán, México.
 
-Here are some ideas to get you started:
+### Sobre mí
+*  Actualmente enfocada en tecnologías en la nube y en mi preparación para la certificación **AWS Certified Cloud Practitioner**.
+*  Me gusta diseñar desde interfaces atractivas hasta arquitecturas de microservicios.
+*  Orgullosa miembro estudiantil de IEEE (promoviendo iniciativas como WIE).
+*  Entusiasta del customing y optimización de entornos en Arch Linux, como de igual forma utilizar Windows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Proyectos Destacados
+* 🍿 **VeryLike:** Plataforma web construida con una arquitectura de microservicios en .NET 10, integrada con la API de TMDB.
+* 🎮 **API Tienda de Videojuegos:** Backend robusto desarrollado con Java y Spring Boot para la gestión de inventario y compras, implementando seguridad con JWT.
+* 👾 **PokéDex REST API:** Una API ligera con filtrado de consultas y manejo de errores personalizados construida con Python y FastAPI.
+
+### Tecnologías y Herramientas
+* **Lenguajes:** C#, Java, Python, JavaScript, HTML
+* **Frameworks & Tech:** .NET, Spring Boot, FastAPI, AWS
+* **Herramientas:** Git, VS Code, Linux
