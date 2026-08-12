@@ -20,10 +20,6 @@
 
 ---
 
-
-
-Estudiante de TSU en Desarrollo e Innovación de Software apasionada por el desarrollo Frontend y las tecnologías Cloud. 
-
 📍 Mérida, Yucatán, México.
 
 ### ✧ Sobre mi esencia y trabajo
