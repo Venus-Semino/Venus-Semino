@@ -10,10 +10,10 @@
 </div>
 
 <div align="center">
-  <a href="mailto:tu-correo@gmail.com">
+  <a href="mailto:venus.semino@tecdesoftware.edu.mx">
     <img src="https://img.shields.io/badge/Contacto-141414?style=flat-square&logo=gmail&logoColor=C8A2C8" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/tu-linkedin">
+  <a href="[https://www.linkedin.com/in/tu-linkedin](https://www.linkedin.com/in/venus-semino/)">
     <img src="https://img.shields.io/badge/LinkedIn-141414?style=flat-square&logo=linkedin&logoColor=C8A2C8" alt="LinkedIn" />
   </a>
 </div>
