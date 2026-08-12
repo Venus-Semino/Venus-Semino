@@ -43,7 +43,22 @@ Soy estudiante de TSU en Desarrollo e Innovación de Software radicada en Mérid
 | **PokéDex API** | API ligera con filtrado de consultas y manejo de errores personalizados. | `Python` `FastAPI` |
 
 <br/>
-### Tecnologías y Herramientas
-* **Lenguajes:** C#, Java, Python, JavaScript, HTML
-* **Frameworks & Tech:** .NET, Spring Boot, FastAPI, AWS
-* **Herramientas:** Git, VS Code, Linux
+
+### ✧ Herramientas y Tecnologías
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-141414?style=flat-square&logo=python&logoColor=C8A2C8" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-141414?style=flat-square&logo=openjdk&logoColor=C8A2C8" alt="Java" />
+  <img src="https://img.shields.io/badge/C%23-141414?style=flat-square&logo=csharp&logoColor=C8A2C8" alt="C#" />
+  <img src="https://img.shields.io/badge/AWS-141414?style=flat-square&logo=amazonwebservices&logoColor=C8A2C8" alt="AWS" />
+  <img src="https://img.shields.io/badge/FastAPI-141414?style=flat-square&logo=fastapi&logoColor=C8A2C8" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/.NET-141414?style=flat-square&logo=dotnet&logoColor=C8A2C8" alt=".NET" />
+  <img src="https://img.shields.io/badge/Arch_Linux-141414?style=flat-square&logo=archlinux&logoColor=C8A2C8" alt="Arch Linux" />
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- Tarjeta de estadísticas de GitHub en tonos oscuros con lila -->
+  <img src="https://github-readme-stats.vercel.app/api?username=Venus-Semino&show_icons=true&hide_border=true&bg_color=141414&title_color=C8A2C8&text_color=9f9f9f&icon_color=C8A2C8" alt="Estadísticas de GitHub" />
+</div>
