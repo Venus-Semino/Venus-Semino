@@ -1,4 +1,5 @@
 # ¡Hola! Soy Venus Getsemaní 
+<img src="https://github.com/Venus-Semino/Venus-Semino/blob/main/descarga%20(1).gif" width="100%" alt="Banner de Venus" />
 
 Estudiante de TSU en Desarrollo e Innovación de Software apasionada por el desarrollo Frontend y las tecnologías Cloud. 
 📍 Mérida, Yucatán, México.
