@@ -43,12 +43,23 @@ Soy estudiante de TSU en Desarrollo e Innovación de Software radicada en Mérid
 ### ✧ Herramientas y Tecnologías
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-141414?style=for-the-badge&logo=python&logoColor=C8A2C8" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-141414?style=for-the-badge&logo=openjdk&logoColor=C8A2C8" alt="Java" />
+  <!-- Lenguajes -->
   <img src="https://img.shields.io/badge/C%23-141414?style=for-the-badge&logo=csharp&logoColor=C8A2C8" alt="C#" />
-  <img src="https://img.shields.io/badge/AWS-141414?style=for-the-badge&logo=amazonwebservices&logoColor=C8A2C8" alt="AWS" />
+  <img src="https://img.shields.io/badge/Java-141414?style=for-the-badge&logo=openjdk&logoColor=C8A2C8" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-141414?style=for-the-badge&logo=python&logoColor=C8A2C8" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-141414?style=for-the-badge&logo=html5&logoColor=C8A2C8" alt="HTML" />
+  <img src="https://img.shields.io/badge/SQL-141414?style=for-the-badge&logo=sqlite&logoColor=C8A2C8" alt="SQL" />
+  <br>
+  <!-- Frameworks y Librerías -->
+  <img src="https://img.shields.io/badge/.NET_10-141414?style=for-the-badge&logo=dotnet&logoColor=C8A2C8" alt=".NET" />
+  <img src="https://img.shields.io/badge/Spring_Boot-141414?style=for-the-badge&logo=springboot&logoColor=C8A2C8" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/FastAPI-141414?style=for-the-badge&logo=fastapi&logoColor=C8A2C8" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/.NET-141414?style=for-the-badge&logo=dotnet&logoColor=C8A2C8" alt=".NET" />
+  <img src="https://img.shields.io/badge/JWT-141414?style=for-the-badge&logo=jsonwebtokens&logoColor=C8A2C8" alt="JWT" />
+  <br>
+  <!-- Entornos, Herramientas y Cloud -->
+  <img src="https://img.shields.io/badge/AWS-141414?style=for-the-badge&logo=amazonwebservices&logoColor=C8A2C8" alt="AWS" />
+  <img src="https://img.shields.io/badge/VS_Code-141414?style=for-the-badge&logo=visualstudiocode&logoColor=C8A2C8" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Git-141414?style=for-the-badge&logo=git&logoColor=C8A2C8" alt="Git" />
   <img src="https://img.shields.io/badge/Arch_Linux-141414?style=for-the-badge&logo=archlinux&logoColor=C8A2C8" alt="Arch Linux" />
 </div>
 
