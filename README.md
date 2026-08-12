@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/Venus-Semino/Venus-Semino/blob/main/descarga%20(1).gif" width="100%" alt="Banner de Venus" />
+<img src="https://github.com/Venus-Semino/Venus-Semino/blob/main/descarga%20(1).gif" width="700" alt="Banner de Venus" />
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=24&pause=1000&color=C8A2C8&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Venus+Getseman%C3%AD+%E2%9C%A8;Desarrolladora+Frontend+%26+Cloud;Fusi%C3%B3n+de+Arte%2C+L%C3%B3gica+y+Minimalismo" alt="Typing SVG" />
 </div>
 
@@ -47,13 +47,13 @@ Soy estudiante de TSU en Desarrollo e Innovación de Software radicada en Mérid
 ### ✧ Herramientas y Tecnologías
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-141414?style=flat-square&logo=python&logoColor=C8A2C8" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-141414?style=flat-square&logo=openjdk&logoColor=C8A2C8" alt="Java" />
-  <img src="https://img.shields.io/badge/C%23-141414?style=flat-square&logo=csharp&logoColor=C8A2C8" alt="C#" />
-  <img src="https://img.shields.io/badge/AWS-141414?style=flat-square&logo=amazonwebservices&logoColor=C8A2C8" alt="AWS" />
-  <img src="https://img.shields.io/badge/FastAPI-141414?style=flat-square&logo=fastapi&logoColor=C8A2C8" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/.NET-141414?style=flat-square&logo=dotnet&logoColor=C8A2C8" alt=".NET" />
-  <img src="https://img.shields.io/badge/Arch_Linux-141414?style=flat-square&logo=archlinux&logoColor=C8A2C8" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/Python-141414?style=for-the-badge&logo=python&logoColor=C8A2C8" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-141414?style=for-the-badge&logo=openjdk&logoColor=C8A2C8" alt="Java" />
+  <img src="https://img.shields.io/badge/C%23-141414?style=for-the-badge&logo=csharp&logoColor=C8A2C8" alt="C#" />
+  <img src="https://img.shields.io/badge/AWS-141414?style=for-the-badge&logo=amazonwebservices&logoColor=C8A2C8" alt="AWS" />
+  <img src="https://img.shields.io/badge/FastAPI-141414?style=for-the-badge&logo=fastapi&logoColor=C8A2C8" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/.NET-141414?style=for-the-badge&logo=dotnet&logoColor=C8A2C8" alt=".NET" />
+  <img src="https://img.shields.io/badge/Arch_Linux-141414?style=for-the-badge&logo=archlinux&logoColor=C8A2C8" alt="Arch Linux" />
 </div>
 
 <br/>
